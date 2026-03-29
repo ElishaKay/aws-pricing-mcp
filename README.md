@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides AWS EC2 instance pricing data. This project includes both a traditional server implementation and a serverless Lambda function.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/trilogy-group-aws-pricing-mcp).
+
 ## Quick Start
 
 ### Lambda Deployment (Recommended)
